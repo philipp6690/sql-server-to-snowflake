@@ -1,0 +1,7 @@
+{
+  "source_table": "your_source_table",
+  "source_columns": ["id", "name", "value", "created_date", "modified_date"],
+  "primary_key_columns": ["id"],
+  "target_table": "your_target_table",
+  "batch_size": 10000
+}
